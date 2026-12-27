@@ -9,7 +9,6 @@ Join **Maya, Leo, and Sam** as you solve broken pipelines, catch silent memory l
 💻 **Public Repository Link:** `https://github.com/Bridgewaytech/who-moved-my-data-stem-sandbox`
 
 ---
-
 ## ⚡ Quick Start: Choose How You Want to Run the Labs
 
 ### Option A: Zero-Install Cloud Browser (Recommended for Schools & Chromebooks)
@@ -20,4 +19,12 @@ No downloads or admin permissions required! Launch a full Linux & Python environ
 4. Once the terminal loads at the bottom of your screen, generate the synthetic school datasets:
    ```bash
    python shared-data/generate_school_data.py
+
+## Core Mindset Axioms:
+# Complexity is inevitable—learn to orchestrate it.
+# Resilience beats perfection.
+# Data is a team sport.
+# Trust must be earned and verified.
+
+## Built by Bridgewaytech / GW Data Innovations (GWDI). All datasets in this repository are 100% synthetic and safe for classroom use.y are 100% synthetic and safe for classroom use.
 
